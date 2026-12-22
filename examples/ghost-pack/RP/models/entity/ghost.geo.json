@@ -1,0 +1,196 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.ghost",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [
+					0,
+					1.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [
+						0,
+						3,
+						0
+					]
+				},
+				{
+					"name": "body",
+					"pivot": [
+						0,
+						4.625,
+						0
+					],
+					"parent": "root",
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								6,
+								-4
+							],
+							"size": [
+								8,
+								10,
+								8
+							],
+							"uv": [
+								0,
+								20
+							]
+						},
+						{
+							"origin": [
+								-4,
+								3,
+								-4
+							],
+							"size": [
+								8,
+								3,
+								4
+							],
+							"uv": [
+								0,
+								54
+							]
+						},
+						{
+							"origin": [
+								-3,
+								3,
+								-3
+							],
+							"size": [
+								6,
+								3,
+								6
+							],
+							"uv": [
+								24,
+								54
+							]
+						}
+					]
+				},
+				{
+					"name": "head",
+					"pivot": [
+						0,
+						16,
+						0
+					],
+					"parent": "body",
+					"cubes": [
+						{
+							"origin": [
+								-5,
+								16,
+								-5
+							],
+							"size": [
+								10,
+								10,
+								10
+							],
+							"uv": [
+								0,
+								0
+							]
+						}
+					]
+				},
+				{
+					"name": "leftArm",
+					"pivot": [
+						4.6,
+						15.5,
+						0.5
+					],
+					"parent": "body",
+					"cubes": [
+						{
+							"origin": [
+								4.1,
+								7,
+								-1
+							],
+							"size": [
+								3,
+								9,
+								3
+							],
+							"uv": [
+								32,
+								32
+							]
+						}
+					]
+				},
+				{
+					"name": "rightArm",
+					"pivot": [
+						-4.5,
+						15.5,
+						0.5
+					],
+					"parent": "body",
+					"cubes": [
+						{
+							"origin": [
+								-7.1,
+								7,
+								-1
+							],
+							"size": [
+								3,
+								9,
+								3
+							],
+							"uv": [
+								32,
+								20
+							]
+						}
+					]
+				},
+				{
+					"name": "skirt",
+					"pivot": [
+						0,
+						6,
+						0
+					],
+					"parent": "body",
+					"cubes": [
+						{
+							"origin": [
+								-2,
+								0,
+								-2
+							],
+							"size": [
+								4,
+								6,
+								4
+							],
+							"uv": [
+								0,
+								0
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

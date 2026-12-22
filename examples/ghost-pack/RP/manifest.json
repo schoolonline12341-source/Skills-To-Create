@@ -1,0 +1,40 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "ghost (resource pack)",
+		"name": "ghost",
+		"uuid": "84a52fca-4804-5dab-90bc-be164edad18e",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"min_engine_version": [
+			1,
+			21,
+			0
+		]
+	},
+	"modules": [
+		{
+			"description": "ghost (resource module)",
+			"type": "resources",
+			"uuid": "24004393-e0a7-5403-bc73-c17351887dc9",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "305aa0bc-709c-5a0c-b128-bc98e221a1b8",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

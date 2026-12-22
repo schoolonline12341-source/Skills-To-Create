@@ -1,0 +1,40 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.ghost.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"body": {
+					"position": {
+						"0": [
+							0,
+							0,
+							0
+						],
+						"1": [
+							0,
+							1.5,
+							0
+						],
+						"2": [
+							0,
+							0,
+							0
+						]
+					}
+				},
+				"leftArm": {
+					"rotation": {
+						"0": "math.sin(query.anim_time * 180) * 8"
+					}
+				},
+				"rightArm": {
+					"rotation": {
+						"0": "math.sin(query.anim_time * 180 + 180) * 8"
+					}
+				}
+			}
+		}
+	}
+}

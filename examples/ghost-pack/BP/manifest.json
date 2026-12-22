@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "ghost (behavior pack)",
+		"name": "ghost",
+		"uuid": "305aa0bc-709c-5a0c-b128-bc98e221a1b8",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"min_engine_version": [
+			1,
+			21,
+			0
+		]
+	},
+	"modules": [
+		{
+			"description": "ghost (behavior module)",
+			"type": "data",
+			"uuid": "ba2ed1a0-12fd-5ea7-9ef1-dfde9810250b",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
